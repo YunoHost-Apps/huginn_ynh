@@ -77,6 +77,7 @@ ram.runtime = "50M"
         "libicu-dev",
         "python3-docutils",
         "pkg-config",
+        "shared-mime-info",
         "cmake",
         "graphviz",
         "jq",
