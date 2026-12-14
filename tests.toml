@@ -18,4 +18,4 @@ test_format = 1.0
     # Commits to test upgrade from
     # -------------------------------
 
-    test_upgrade_from.1f92ffd96518c8c7eb23c9b070fde133c30c9897.name = "Upgrade from 2025.01.23~ynh1"
+    test_upgrade_from.0e9267d84b9c68dcadb636d6a2aaed9e0b3e42ef.name = "2026.02.21~ynh1"
