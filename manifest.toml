@@ -7,7 +7,7 @@ name = "Huginn"
 description.en = "Build agents that monitor and act on your behalf"
 description.fr = "Créez des agents qui surveillent et agissent en votre nom"
 
-version = "2026.02.20~ynh1"
+version = "2026.12.13~ynh1"
 
 maintainers = ["aurel"]
 
@@ -49,8 +49,8 @@ ram.runtime = "50M"
 
 [resources]
     [resources.sources.main]
-    url = "https://github.com/huginn/huginn/archive/9328c1eb5a064eb3c1aefa52202009b657ee46c2.tar.gz"
-    sha256 = "8c29712870b291e61934c7af3db498681074e5afc47d10e096d00359ba2401a3"
+    url = "https://github.com/huginn/huginn/archive/28536debb2bb93d62fadce667b6fa5c4000a47c0.tar.gz"
+    sha256 = "8d91f4f82acddbbf39dd9f6d0295f95cb994c87a2d835ec615c87d4c56d2cc5b"
 
     # Yeah there is a release but it's 2 years old and the doc tells to git commit…
     autoupdate.strategy = "latest_github_commit"
@@ -77,10 +77,12 @@ ram.runtime = "50M"
         "libicu-dev",
         "python3-docutils",
         "pkg-config",
+        "shared-mime-info",
         "cmake",
         "graphviz",
         "jq",
         "openssl",
+        "runit",
 
         "autoconf",
         "automake",
@@ -100,5 +102,8 @@ ram.runtime = "50M"
     [resources.database]
     type = "mysql"
 
+    [resources.nodejs]
+    version = "24"
+
     [resources.ruby]
-    version = "3.2.4"
+    version = "4.0.10"
